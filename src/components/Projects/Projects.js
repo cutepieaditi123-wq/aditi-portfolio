@@ -52,8 +52,8 @@ function Projects() {
               isBlog={false}
               title="Personal Portfolio"
               description="A responsive personal portfolio website built using React.js to showcase my projects, skills, education, and achievements with a modern and attractive user interface."
-              ghLink="https://github.com/cutepieaditi123-wq/Portfolio"
-              demoLink="https://YOUR-PORTFOLIO-LIVE-LINK"
+              ghLink="https://github.com/cutepieaditi123-wq/aditi-portfolio.git"
+              demoLink=""
             />
           </Col>
 
